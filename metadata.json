@@ -1,0 +1,6 @@
+{
+  "name": "SmartRoute Express",
+  "description": "SmartRoute Express - Premium Modern Local & Global Logistics Website with Live Tracking, Pricing, and Booking Systems",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
