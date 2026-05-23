@@ -112,7 +112,7 @@ export default function CoverageMap() {
   const [mapZoom, setMapZoom] = useState(8);
 
   const GOOGLE_MAPS_API_KEY =
-    process.env.GOOGLE_MAPS_PLATFORM_KEY ||
+    (typeof process !== 'undefined' && process?.env ? process.env.GOOGLE_MAPS_PLATFORM_KEY : '') ||
     (import.meta as any).env?.VITE_GOOGLE_MAPS_PLATFORM_KEY ||
     '';
 
